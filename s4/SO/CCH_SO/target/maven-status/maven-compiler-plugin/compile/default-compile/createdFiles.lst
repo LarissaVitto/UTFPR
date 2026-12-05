@@ -1,0 +1,9 @@
+com\mycompany\cch_so\EscalonadorFIFO.class
+com\mycompany\cch_so\GerenciadorDeFilas$FilaEspera.class
+com\mycompany\cch_so\EscalonadorPrioridade.class
+com\mycompany\cch_so\GerenciadorDeFilas$ListaFinalizados.class
+com\mycompany\cch_so\EstadoProcesso.class
+com\mycompany\cch_so\GerenciadorDeFilas$FilaProntos.class
+com\mycompany\cch_so\CCH_SO.class
+com\mycompany\cch_so\GerenciadorDeFilas.class
+com\mycompany\cch_so\Processo.class
