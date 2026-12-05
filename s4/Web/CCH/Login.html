@@ -16,47 +16,50 @@
 
     <!-- MENU -->
     <nav class="menu">
-
+        <a href="Home.html">
             <img src="img/logo.png" alt="Logo" width="50" class="logo">
+        </a>
 
         <a href="Home.html">
-            <header>Home</header>
+            <span>Home</span>
         </a>
 
-        <a href="Cadastro.html">
-            <header>Cadastro</header>
+        <a href="CadastroUsuario.html">
+            <span>Cadastro</span>
         </a>
-
     </nav>
 
     <!-- LOGIN -->
-    <div class="container login mt-5">
+    <main class="container px-3">
+        <div class="login">
 
-        <h2 class="mb-4">Login</h2>
+            <div class="login-cabecalho">
+                <h2>Seja bem-vindo</h2>
+                <p>Entre para acessar seus jogos, animes e mangás!</p>
+            </div>
 
-        <form action="Home.html">
+            <form action="Home.html">
 
-            <label for="email">Nome de usuário ou e-mail</label>
-            <input type="text" id="email" name="email"
-                placeholder="Digite seu usuário ou e-mail" required>
+                <div class="campo-login">
+                    <label for="email">Nome de usuário ou e-mail</label>
+                    <input type="text" id="email" name="email" placeholder="Digite seu usuário ou e-mail" required>
+                </div>
 
-            <br><br>
+                <div class="campo-login">
+                    <label for="password">Senha de acesso</label>
+                    <input type="password" id="password" name="password" placeholder="Digite sua senha" required>
+                </div>
 
-            <label for="password">Senha de acesso:</label>
-            <input type="password" id="password" name="password"
-                placeholder="Digite sua senha" required>
+                <button type="submit">Entrar</button>
 
-            <br><br>
+            </form>
 
-            <button type="submit">Entrar</button>
+            <div class="login-rodape">
+                <span>Não possui uma conta? <a href="CadastroUsuario.html">Cadastre-se</a></span>
+            </div>
 
-        </form>
-
-        <br>
-
-        <h5>Não possui uma conta? <a href="CadastroUsuario.html">Cadastre-se</a> </h5>
-
-    </div>
+        </div>
+    </main>
 
 </body>
 

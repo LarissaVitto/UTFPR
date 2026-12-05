@@ -16,53 +16,56 @@
 
     <!-- MENU -->
     <nav class="menu">
-
+        <a href="Home.html">
             <img src="img/logo.png" alt="Logo" width="50" class="logo">
+        </a>
 
         <a href="Home.html">
-            <header>Home</header>
+            <span>Home</span>
         </a>
 
         <a href="Login.html">
-            <header>Login</header>
+            <span>Login</span>
         </a>
-
     </nav>
 
     <!-- CADASTRO -->
-    <div class="container cadastro mt-5">
+    <main class="container px-3">
+        <div class="cadastro">
 
-        <h2 class="mb-4">Cadastro</h2>
+            <div class="cadastro-cabecalho">
+                <h2>Criar conta</h2>
+                <p>Cadastre-se para organizar seus jogos, animes e mangás!</p>
+            </div>
 
-        <form action="Login.html">
+            <form action="Login.html">
 
-            <label for="email">E-mail</label>
-            <input type="email" id="email" name="email"
-                placeholder="Digite seu e-mail" required>
+                <div class="campo-cadastro">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                </div>
 
-            <br><br>
+                <div class="campo-cadastro">
+                    <label for="nomeUsuario">Nome de usuário</label>
+                    <input type="text" id="nomeUsuario" name="nomeUsuario" placeholder="Digite seu nome de usuário"
+                        required>
+                </div>
 
-            <label for="nomeUsuario">Nome de usuário</label>
-            <input type="text" id="nomeUsuario" name="nomeUsuario"
-                placeholder="Digite seu nome de usuário" required>
+                <div class="campo-cadastro">
+                    <label for="password">Senha de acesso</label>
+                    <input type="password" id="password" name="password" placeholder="Digite sua senha" required>
+                </div>
 
-            <br><br>
+                <button type="submit">Cadastrar</button>
 
-            <label for="password">Senha de acesso:</label>
-            <input type="password" id="password" name="password"
-                placeholder="Digite sua senha" required>
+            </form>
 
-            <br><br>
+            <div class="cadastro-rodape">
+                <span>Já possui uma conta? <a href="Login.html">Faça login</a></span>
+            </div>
 
-            <button type="submit">Cadastrar</button>
-
-        </form>
-
-        <br>
-
-        <h5>Já possui uma conta? <a href="Login.html">Faça login</a> </h5>
-
-    </div>
+        </div>
+    </main>
 
 </body>
 

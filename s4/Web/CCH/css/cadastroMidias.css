@@ -16,43 +16,80 @@ body {
 
 .container-cadastro {
     width: 90%;
-    max-width: 700px;
-    margin: 40px auto;
-    padding: 30px;
-    background-color: var(--cor_fundo2);
+    max-width: 560px;
+    margin: 48px auto;
+    padding: 36px 32px;
+    background-color: var(--cor_fundo);
     color: var(--cor_texto);
-    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
     box-sizing: border-box;
     flex: 1;
 }
 
 .container-cadastro h1 {
-    color: var(--cor_foco);
+    font-weight: 700;
     text-align: center;
+    margin-bottom: 6px;
+}
+
+.container-cadastro > p {
+    font-size: 0.92rem;
+    text-align: center;
+    opacity: 0.75;
+    margin-bottom: 28px;
 }
 
 .formulario {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 18px;
 }
 
 .campo {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+}
+
+.campo label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    opacity: 0.9;
 }
 
 .campo input,
 .campo select,
 .campo textarea {
     width: 100%;
-    padding: 10px;
-    border: 1px solid gray;
-    border-radius: 8px;
+    padding: 12px 14px;
+    background-color: rgba(255, 255, 255, 0.06);
+    color: var(--cor_texto);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
     box-sizing: border-box;
-    background-color: white;
-    color: black;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.campo select option {
+    background-color: var(--cor_fundo);
+    color: var(--cor_texto);
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: var(--cor_foco, #9ef7ff);
+    background-color: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 0 0 3px rgba(158, 247, 255, 0.18);
 }
 
 .campo textarea {
@@ -62,26 +99,41 @@ body {
 
 .botoes {
     display: flex;
-    gap: 15px;
+    gap: 12px;
+    margin-top: 6px;
 }
 
 .botoes button {
-    font-size: 16px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
     width: 100%;
-    padding: 20px;
+    padding: 12px;
     border: none;
-    border-radius: 8px;
-    background-color: #66657c;
-    color: white;
+    border-radius: 10px;
+    background: var(--cor_foco, #9ef7ff);
+    color: #ffffff;
     cursor: pointer;
+    transition: transform 0.15s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.botoes button[type="reset"] {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .botoes button:hover {
-    background-color: #514f68;
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.botoes button:active {
+    transform: translateY(0);
 }
 
 footer {
     margin: 0;
+    padding: 16px 0;
     width: 100%;
     box-sizing: border-box;
     text-align: center;
@@ -90,13 +142,14 @@ footer {
 footer p {
     margin: 0;
     font-size: 14px;
+    opacity: 0.75;
 }
 
 @media (max-width: 500px) {
     .container-cadastro {
         width: 95%;
-        padding: 20px;
-        margin: 20px auto;
+        padding: 24px 20px;
+        margin: 24px auto;
     }
 
     .botoes {

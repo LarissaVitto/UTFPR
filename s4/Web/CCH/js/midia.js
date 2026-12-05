@@ -1,6 +1,5 @@
-//  Midias que temos no site
 const midias = {
-    // ================= JOGOS =================
+    // JOGOS 
     "stardew-valley": {
         titulo: "Stardew Valley",
         categoria: "Jogo • Simulação / RPG",
@@ -74,7 +73,7 @@ const midias = {
         descricao: "Entre em batalhas frenéticas para ser o último sobrevivente, construa estruturas em tempo real e explore diversos modos criados pela comunidade."
     },
 
-    // ================= ANIMES =================
+    //  ANIMES 
     "naruto": {
         titulo: "Naruto",
         categoria: "Anime • Shounen / Aventura",
@@ -154,7 +153,7 @@ const midias = {
         descricao: "Separados desde cedo, os gêmeos Yuru e Asa descobrem que comandam entidades sobrenaturais chamadas Daemons e enfrentam uma conspiração oculta."
     },
 
-    // ================= MANGÁS =================
+    //  MANGÁS 
     "dragon-ball": {
         titulo: "Dragon Ball",
         categoria: "Mangá • Shounen / Aventura",
@@ -227,16 +226,61 @@ const midias = {
 const params = new URLSearchParams(window.location.search);
 const idMidia = params.get("id");
 
+function obterClasseTag(indice, parte) {
+    const limpa = parte.trim().toLowerCase();
+    if (
+        indice === 0 &&
+        (limpa.includes("jogo") || limpa.includes("anime") || limpa.includes("mangá") || limpa.includes("manga") || limpa.includes("manhwa"))
+    ) {
+        return "tag-roxo";
+    }
+
+    const cores = ["tag-azul", "tag-verde", "tag-salmao"];
+    return cores[(indice + cores.length - 1) % cores.length];
+}
+
+function renderizarTagsCategoria(textoCategoria) {
+    if (!textoCategoria) return "";
+
+    const partes = textoCategoria
+        .split(/[•/]/)
+        .map(function (item) {
+            return item.trim();
+        })
+        .filter(Boolean);
+
+    return partes
+        .map(function (parte, idx) {
+            const classeCor = obterClasseTag(idx, parte);
+            return '<span class="badge rounded-pill ' + classeCor + '">' + parte + "</span>";
+        })
+        .join(" ");
+}
+
 // Preenche a pagina de acordo com o ID
 if (idMidia && midias[idMidia]) {
     const dados = midias[idMidia];
 
     document.title = `Your Midia List - ${dados.titulo}`;
-    document.getElementById("titulo-midia").innerText = dados.titulo;
-    document.getElementById("categoria-midia").innerText = dados.categoria;
-    document.getElementById("descricao-midia").innerText = dados.descricao;
+
+    const elTitulo = document.getElementById("titulo-midia");
+    if (elTitulo !== null) {
+        elTitulo.innerText = dados.titulo;
+    }
+
+    const elTagsCat = document.getElementById("tags-categoria-midia");
+    if (elTagsCat !== null) {
+        elTagsCat.innerHTML = renderizarTagsCategoria(dados.categoria);
+    }
+
+    const elDesc = document.getElementById("descricao-midia");
+    if (elDesc !== null) {
+        elDesc.innerText = dados.descricao;
+    }
 
     const img = document.getElementById("imagem-midia");
-    img.src = dados.imagem;
-    img.alt = dados.titulo;
+    if (img !== null) {
+        img.src = dados.imagem;
+        img.alt = dados.titulo;
+    }
 }

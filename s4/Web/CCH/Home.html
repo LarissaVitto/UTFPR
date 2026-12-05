@@ -19,6 +19,10 @@
     <nav class="menu">
         <img src="img/logo.png" alt="Logo" width="50" class="logo">
 
+        <a href="CadastroMidias.html">
+            <header>Cadastrar Mídia</header>
+        </a>
+
         <a href="Login.html">
             <header>Login</header>
         </a>
@@ -32,107 +36,17 @@
         </a>
     </nav>
 
-
     <!-- JOGOS -->
 
     <div class="container jogos mt-4">
 
-        <h3 class="mb-3">Jogos</h3>
-
+        <h3 class="mb-3">Jogos Mais Jogados</h3>
+        <p>Confira os jogos mais jogados do momento pelos nossos usuários!</p>
         <!-- Carrossel Nativo do Bootstrap -->
         <div id="carouselJogos" class="carousel slide" data-bs-ride="false">
 
-            <div class="carousel-inner">
-
-                <!-- JOGOS - SLIDE 1 -->
-                <div class="carousel-item active">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-
-                            <a href="MidiaHome.html?id=stardew-valley">
-                                <img src="https://www.quadrorama.com.br/wp-content/uploads/2024/05/66-2.png"
-                                    class="d-block w-100 img-cover" alt="Stardew Valley">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=minecraft">
-                                <img src="https://m.media-amazon.com/images/M/MV5BMjM4MzE0MGItY2U4OS00MTU5LTgwNWUtYzMxZjMzMTQ5Yjg1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-                                    class="d-block w-100 img-cover" alt="Minecraft">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=cyberpunk-2077">
-                                <img src="https://store-images.s-microsoft.com/image/apps.47379.63407868131364914.bcaa868c-407e-42c2-baeb-48a3c9f29b54.89bb995b-b066-4a53-9fe4-0260ce07e894"
-                                    class="d-block w-100 img-cover" alt="Cyberpunk 2077">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- JOGOS - SLIDE 2 -->
-                <div class="carousel-item">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=fallout-4">
-                                <img src="https://m.media-amazon.com/images/I/81LVtnitzDL._AC_UF1000,1000_QL80_.jpg"
-                                    class="d-block w-100 img-cover" alt="Fallout 4">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=peak">
-                                <img src="https://m.media-amazon.com/images/M/MV5BY2NkZTAxNTQtNDg0YS00ZDdhLTk4OTgtZWQyMzJmODJlYmVkXkEyXkFqcGc@._V1_.jpg"
-                                    class="d-block w-100 img-cover" alt="Peak">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=the-legend-of-zelda-ocarina-of-time">
-                                <img src="https://static.wikia.nocookie.net/dublagem/images/8/8f/The_Legend_of_Zelda_Ocarina_of_Time.png/revision/latest?cb=20260908175834&path-prefix=pt-br"
-                                    class="d-block w-100 img-cover" alt="The Legend of Zelda: Ocarina of Time">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- JOGOS - SLIDE 3 -->
-                <div class="carousel-item">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=animal-crossing-new-horizons">
-                                <img src="https://m.media-amazon.com/images/I/81KKBjilaGL.jpg"
-                                    class="d-block w-100 img-cover" alt="Animal Crossing New Horizons">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=it-takes-two">
-                                <img src="https://m.media-amazon.com/images/M/MV5BM2YyMDg4YzctMWFlYy00YWNhLWFkNDQtOTZlZjBkMDU5YTdmXkEyXkFqcGc@._V1_.jpg"
-                                    class="d-block w-100 img-cover" alt="It Takes Two">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=red-dead-redemption-2">
-                                <img src="https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png"
-                                    class="d-block w-100 img-cover" alt="Red Dead Redemption 2">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-
+            <!-- Slides gerados por js/home.js -->
+            <div class="carousel-inner" id="lista-jogos"></div>
 
             <!-- SETINHAS DOS JOGOS -->
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselJogos" data-bs-slide="prev"
@@ -162,100 +76,12 @@
 
     <div class="container animes">
 
-        <h3 class="mb-3">Animes</h3>
-
+        <h3 class="mb-3">Animes Mais Assistidos</h3>
+        <p>Confira os animes mais assistidos do momento pelos nossos usuários!</p>
         <div id="carouselAnimes" class="carousel slide" data-bs-ride="false">
 
-            <div class="carousel-inner">
-
-                <!-- ANIMES - SLIDE 1 -->
-                <div class="carousel-item active">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=naruto">
-                                <img src="https://i.pinimg.com/736x/8e/0c/a4/8e0ca411af3e62be7026cf797222c74d.jpg"
-                                    class="d-block w-100 img-cover" alt="Naruto">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=akira">
-                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfi_J8gb7kdJqFwoO9gDp-kP6PhOMwnxkirD_Ef4tPi-HbU_2Lh2oL9yw&s=10"
-                                    class="d-block w-100 img-cover" alt="Akira">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=saiki-kusuo">
-                                <img src="https://m.media-amazon.com/images/M/MV5BMzJhYWEyMWUtZDYwNS00NTU4LTgwODItYjBlNzEwMTc5MTc2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-                                    class="d-block w-100 img-cover" alt="Saiki Kusuo">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- ANIMES - SLIDE 2 -->
-                <div class="carousel-item">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=cyberpunk-2077">
-                                <img src="https://upload.wikimedia.org/wikipedia/pt/6/68/Cyberpunk_mercenarios.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
-                                    class="d-block w-100 img-cover" alt="Cyberpunk: Edgerunners">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=kamisama-kiss">
-                                <img src="https://m.media-amazon.com/images/M/MV5BYjQ2NWQ0Y2UtYzU5Yi00ZjI2LWE2MDEtMjRhZDNlZWJhOWQ3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-                                    class="d-block w-100 img-cover" alt="Kamisama Kiss">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=spirited-away">
-                                <img src="https://m.media-amazon.com/images/M/MV5BYmZmMmM4OTYtMDkyNi00ZDI5LThiODItNzhlZGI3ZDJmZDZiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
-                                    class="d-block w-100 img-cover" alt="A Viagem de Chihiro">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- ANIMES - SLIDE 3 -->
-                <div class="carousel-item">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=a-voz-do-silencio">
-                                <img src="https://static.wikia.nocookie.net/fandubpediabrasil/images/5/51/A_voz_do_Silecio_Poster_por_Snapper26.png/revision/latest?cb=20260302174049&path-prefix=pt-br"
-                                    class="d-block w-100 img-cover" alt="A Voz do Silêncio">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=o-castelo-animado">
-                                <img src="https://static.wikia.nocookie.net/dublagem/images/1/1c/CasteloAnimado.jpg/revision/latest/scale-to-width-down/1200?cb=20241009213143&path-prefix=pt-br"
-                                    class="d-block w-100 img-cover" alt="O Castelo Animado">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=neon-genesis-evangelion">
-                                <img src="https://sm.ign.com/ign_br/screenshot/default/mv5bmju0mzqwmmmtmwu3os00mdc0lwizotitzme1mjzlymexmgjixkeyxkfq_5wq9.jpg"
-                                    class="d-block w-100 img-cover" alt="Neon Genesis Evangelion">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-
+            <!-- Slides gerados por js/home.js -->
+            <div class="carousel-inner" id="lista-animes"></div>
 
             <!-- SETINHAS DOS ANIMES -->
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselAnimes" data-bs-slide="prev"
@@ -285,100 +111,12 @@
 
     <div class="container mangas">
 
-        <h3 class="mb-3">Mangás</h3>
-
+        <h3 class="mb-3">Mangás Mais Populares</h3>
+        <p>Confira os mangás mais lidos do momento pelos nossos usuários!</p>
         <div id="carouselMangas" class="carousel slide" data-bs-ride="false">
 
-            <div class="carousel-inner">
-
-                <!-- MANGÁS - SLIDE 1 -->
-                <div class="carousel-item active">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=dragon-ball">
-                                <img src="https://m.media-amazon.com/images/I/71IIA44vw1L._AC_UF1000,1000_QL80_.jpg"
-                                    class="d-block w-100 img-cover" alt="Dragon Ball">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=jujutsu-kaisen">
-                                <img src="https://d14d9vp3wdof84.cloudfront.net/image/589816272436/image_admek1bo790f789gq0rcl1b13k/-S897-f.webp"
-                                    class="d-block w-100 img-cover" alt="Jujutsu Kaisen">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=demon-slayer">
-                                <img src="https://m.media-amazon.com/images/I/81ZNkhqRvVL.jpg"
-                                    class="d-block w-100 img-cover" alt="Demon Slayer">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- MANGÁS - SLIDE 2 -->
-                <div class="carousel-item">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=one-piece">
-                                <img src="https://m.media-amazon.com/images/I/716EGgqzyOL.jpg"
-                                    class="d-block w-100 img-cover" alt="One Piece">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=naruto">
-                                <img src="https://m.media-amazon.com/images/I/91xUwI2UEVL.jpg"
-                                    class="d-block w-100 img-cover" alt="Naruto">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=naruto-shippuden">
-                                <img src="https://m.media-amazon.com/images/I/81pb6AXtGaL._AC_UF894,1000_QL80_.jpg"
-                                    class="d-block w-100 img-cover" alt="Naruto Shippuden">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- MANGÁS - SLIDE 3 -->
-                <div class="carousel-item">
-                    <div class="row g-4">
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=tokyo-ghoul">
-                                <img src="https://d14d9vp3wdof84.cloudfront.net/image/589816272436/image_3gs3o7lhgp47l8hge2nh0ptt6p/-S897-f.webp"
-                                    class="d-block w-100 img-cover" alt="Tokyo Ghoul">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=attack-on-titan">
-                                <img src="https://m.media-amazon.com/images/I/81qPzeEO5IL.jpg"
-                                    class="d-block w-100 img-cover" alt="Attack on Titan">
-                            </a>
-                        </div>
-
-                        <div class="col-4">
-                            <a href="MidiaHome.html?id=a-voz-do-silencio">
-                                <img src="https://m.media-amazon.com/images/I/91aGIfy7M+L.jpg"
-                                    class="d-block w-100 img-cover" alt="The Promised Neverland">
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
-
+            <!-- Slides gerados por js/home.js -->
+            <div class="carousel-inner" id="lista-mangas"></div>
 
             <!-- SETINHAS DOS MANGÁS -->
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselMangas" data-bs-slide="prev"
@@ -400,12 +138,32 @@
         </div>
     </div>
 
+    <hr class="my-5">
+
+    <!-- BARRA DE PESQUISA-->
+    <div class="container mt-4">
+        <h3 class="mb-3">Pesquisa</h3>
+        <input type="text" id="busca-home" class="form-control busca-home"
+            placeholder="Buscar jogo, anime, mangá ou categoria...">
+    </div>
+
+
+    <!-- CATÁLOGO -->
+    <div class="container catalogo">
+        <h3 class="mb-3">Catálogo</h3>
+        <p>Confira todos os títulos disponíveis em nosso catálogo!</p>
+        <!-- Cards gerados por js/home.js -->
+        <div class="row g-4" id="catalogo-lista"></div>
+    </div>
+
 
     <!-- RODAPÉ -->
     <footer class="text-center mt-5 mb-3">
         <p>&copy; 2026 - Your Midia List</p>
     </footer>
 
+    <script src="js/catalogo.js"></script>
+    <script src="js/home.js"></script>
 </body>
 
 </html>

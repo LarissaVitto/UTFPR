@@ -1,33 +1,97 @@
 .cadastro {
-    padding: 30px;
-    max-width: 500px;
+    max-width: 440px;
+    margin: 60px auto;
+    padding: 36px 32px;
     background-color: var(--cor_fundo);
     color: var(--cor_texto);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.cadastro-cabecalho {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.cadastro-cabecalho h2 {
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.cadastro-cabecalho p {
+    font-size: 0.92rem;
+    opacity: 0.75;
+    margin: 0;
+}
+
+.campo-cadastro {
+    margin-bottom: 18px;
+}
+
+.cadastro label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    opacity: 0.9;
 }
 
 .cadastro input {
     width: 100%;
-    padding: 10px;
-    border: 1px solid gray;
-    border-radius: 8px;
-    margin-top: 5px;
+    padding: 12px 14px;
+    background-color: rgba(255, 255, 255, 0.06);
+    color: var(--cor_texto);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.cadastro input::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.cadastro input:focus {
+    border-color: var(--cor_foco, #9ef7ff);
+    background-color: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 0 0 3px rgba(158, 247, 255, 0.18);
 }
 
 .cadastro button {
     width: 100%;
-    padding: 10px;
+    padding: 12px;
+    margin-top: 6px;
     border: none;
-    border-radius: 8px;
-    background-color: #66657c;
-    color: white;
+    border-radius: 10px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: transform 0.15s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    background: var(--cor_foco, #9ef7ff);
 }
 
 .cadastro button:hover {
-    background-color: #25a583;
+    filter: brightness(1.1);
+}
+
+.cadastro button:active {
+    transform: translateY(0);
+}
+
+.cadastro-rodape {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    font-size: 0.92rem;
 }
 
 .cadastro a {
-    color: var(--cor_foco);
+    color: var(--cor_foco, #ff928b);
+    font-weight: 600;
     text-decoration: none;
 }
 
